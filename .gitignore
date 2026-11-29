@@ -1,0 +1,10 @@
+.bundle/
+vendor/
+.env
+.deployagram
+tmp/
+log/
+.idea/
+
+# IntelliJ IDEA project files
+*.iml
