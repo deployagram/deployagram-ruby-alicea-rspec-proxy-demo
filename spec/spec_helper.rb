@@ -1,3 +1,5 @@
+require_relative "../lib/alice_a/app_a"
+
 require_relative "support/doubles"
 require_relative "support/app_a_helpers"
 
